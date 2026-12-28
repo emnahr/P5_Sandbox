@@ -1,0 +1,33 @@
+{
+  "collector_version": "1",
+  "sample": "C:\\sample\\tree.exe",
+  "sample_args": [],
+  "out_dir": "C:\\out",
+  "stdin_lines": 20,
+  "truth_dir": null,
+  "background": null,
+  "background_pid": null,
+  "limit_seconds": 90,
+  "test_dir": "C:\\tests",
+  "root_pid": 4360,
+  "root_pids": [
+    4360
+  ],
+  "family_pids": [
+    4080,
+    4216,
+    4280,
+    4360,
+    4444,
+    4684
+  ],
+  "started_at": "2026-12-28T20:28:48.441",
+  "ended_at": "2026-12-28T20:29:18.185",
+  "elapsed_seconds": 29.744,
+  "timed_out": false,
+  "procmon_ready_method": "WaitForIdle",
+  "csv_ok": true,
+  "files_before": {},
+  "files_after": {},
+  "notes": []
+}

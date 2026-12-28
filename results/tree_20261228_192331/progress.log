@@ -1,0 +1,14 @@
+2026-12-28T20:28:44.677 started: sample=C:\sample\tree.exe limit=90 s
+2026-12-28T20:28:44.679 2/8 files before
+2026-12-28T20:28:44.682 3/8 start Procmon
+2026-12-28T20:28:44.959 4/8 wait until Procmon is ready
+2026-12-28T20:28:48.436 Procmon ready (WaitForIdle)
+2026-12-28T20:28:48.438 5/8 run the sample
+2026-12-28T20:28:51.759 sample started (launch 1 of 1), root pid 4360
+2026-12-28T20:28:51.760 6/8 wait for the end or the time limit (90 s)
+2026-12-28T20:29:18.186 sample finished or stopped: timed_out=False after 29.7 s
+2026-12-28T20:29:18.187 7/8 stop Procmon
+2026-12-28T20:29:27.998 8/8 export the trace to CSV (can take a while)
+2026-12-28T20:29:27.999 Procmon stopped; exporting
+2026-12-28T20:29:35.357 export finished: csv_ok=True
+2026-12-28T20:29:35.409 done: timed_out=False root_pid=4360 csv_ok=True
