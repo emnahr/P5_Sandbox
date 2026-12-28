@@ -1,0 +1,18 @@
+{
+  "vboxmanage": "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+  "vm_name": "win11-lab",
+  "snapshot": "propre",
+  "guest_user": "Sarah",
+  "guest_password": "CHANGE_ME",
+  "start_type": "gui",
+  "discard_state_before_start": false,
+  "ready_timeout_seconds": 300,
+  "guest_collector_path": "C:\\tools\\collector.py",
+  "guest_sample_dir": "C:\\sample",
+  "guest_out_dir": "C:\\out",
+  "guest_test_dir": "C:\\tests",
+  "default_limit_seconds": 60,
+  "collector_extra_timeout_seconds": 900,
+  "collector_local_path": "../guest/collector.py",
+  "results_dir": "../results"
+}

@@ -1,0 +1,18 @@
+# secrets and big files: never in Git
+host/config.json
+results/
+__pycache__/
+*.pml
+*.iso
+*.vdi
+*.vmdk
+# Python and PyInstaller
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+
+evidence/
+day2Events.csv
